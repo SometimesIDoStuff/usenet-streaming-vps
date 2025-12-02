@@ -1,0 +1,35 @@
+# Usenet Streaming VPS - Git Ignore Rules
+# These files contain sensitive data and should NEVER be committed
+
+# Credentials (CRITICAL - never commit!)
+credentials.txt
+.env
+
+# Docker secrets directory (contains all sensitive values)
+secrets/
+
+# Docker data volumes
+data/
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+*.tmp
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker Compose override (may contain custom configs)
+docker-compose.override.yml
